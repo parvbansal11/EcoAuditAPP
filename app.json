@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "EcoAudit",
+    "slug": "ecoaudit-app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "ecoaudit",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F7F4EE"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "in.ecoxchange.ecoaudit",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "EcoAudit verifies you are physically present at the campus event you log. Location is recorded only during an active session.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "EcoAudit verifies you remain at the event site during the entire session, even if the app is in the background.",
+        "NSCameraUsageDescription": "EcoAudit captures photo evidence bound to your active event session. Photos are watermarked with location and timestamp.",
+        "NSPhotoLibraryUsageDescription": "Used only when you choose to attach existing media to an event session."
+      }
+    },
+    "android": {
+      "package": "in.ecoxchange.ecoaudit",
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F4EE"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "web": { "bundler": "metro" },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "EcoAudit verifies you remain at the event site during the entire session.",
+          "isAndroidBackgroundLocationEnabled": true
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "EcoAudit captures evidence photos bound to your active event session."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Used only when you choose to attach existing media to an event session."
+        }
+      ]
+    ],
+    "experiments": { "typedRoutes": true }
+  }
+}

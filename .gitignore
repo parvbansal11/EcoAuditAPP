@@ -1,0 +1,31 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.DS_Store
+*.tsbuildinfo
+
+# Native
+ios/Pods/
+ios/build/
+android/.gradle/
+android/build/
+android/app/build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Supabase local dev
+supabase/.temp/
+supabase/.branches/
+
+# Expo
+.expo-shared/
+expo-env.d.ts
